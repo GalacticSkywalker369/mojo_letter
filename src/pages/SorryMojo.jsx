@@ -195,7 +195,7 @@ const SorryMojo = () => {
             </section>
 
         </main>
-       <BackgroundMusic />
+       
         </>
     
   )
