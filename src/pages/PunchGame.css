@@ -1,0 +1,237 @@
+/* Scoped Game Container */
+.punch-game-body {
+	font-family: "Luckiest Guy", sans-serif;
+	background: radial-gradient(ellipse at center, rgba(55, 65, 70, 1) 0%, rgba(0, 0, 0, 1) 100%);
+	height: 100vh;
+	width: 100vw;
+	overflow: hidden;
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+}
+
+.punch-game-body * {
+	box-sizing: border-box;
+}
+
+.punch-game-body main {
+	height: 100%;
+	width: 100%;
+	background-color: transparent;
+	padding: 0;
+	display: block;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+.back-btn {
+	position: absolute;
+	top: 1em;
+	right: 1em;
+	z-index: 99999999;
+	background: transparent;
+	color: white;
+	border: 1px solid white;
+	padding: 5px 15px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+div#bottombar {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	margin: 0;
+	margin-bottom: 2em;
+}
+
+.optionsbar {
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+	justify-content: space-between;
+	margin: 2.5em;
+}
+
+#scene {
+	height: 100vh;
+	width: 100vw;
+	max-width: 80vh;
+	margin: 0 auto;
+	overflow: hidden;
+	position: relative;
+}
+
+#overlay {
+	text-align: center;
+	color: #fff;
+	font-size: 8vw;
+	display: flex;
+	flex-flow: column wrap;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.7);
+	z-index: 1000;
+}
+
+#overlay button {
+	font-size: 60%;
+	font-weight: 900;
+	padding: 10px 25px;
+	border: 0;
+	background: #000;
+	color: #fff;
+	margin-top: 0.5em;
+	cursor: pointer;
+}
+
+#overlay .instructions {
+	font-weight: 100;
+	font-family: arial;
+	font-size: 30%;
+	text-transform: uppercase;
+	margin-top: 1em;
+	padding: 0.5em;
+	background: rgba(0, 0, 0, 0.5);
+}
+
+#overlay .score { font-size: 80%; color: rgba(200, 55, 55, 1); }
+#overlay p { font-size: 30%; background: rgba(255, 255, 255, 0.2); padding: 1em; }
+
+button#mute {
+	z-index: 99999999;
+	position: absolute;
+	left: 0.5em;
+	top: 0.5em;
+	font-size: 5vw;
+	background: transparent;
+	border: 0;
+	cursor: pointer;
+}
+button#mute::after { content: "🔊"; }
+button#mute.on::after { content: "🔈"; }
+
+button#start { animation: blink 1s infinite; }
+
+#score { float: left; color: #f33; font-size: 10vw; }
+#time { float: right; color: #fff; font-size: 10vw; }
+
+#talk {
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	background: linear-gradient(rgba(255, 235, 59, 0.72), rgba(255, 59, 59, 0.72));
+	width: 1.5em;
+	transition: 250ms;
+}
+
+#badman {
+	position: relative;
+	left: calc(50% - 160px);
+	top: calc(38% - 170px);
+	animation: bm_idle 1s infinite;
+}
+
+#badman .head {
+	width: 320px;
+	height: 372px;
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-size: contain;
+	animation: bm_head_idle 2s infinite;
+}
+
+#badman .head::before {
+	display: none;
+}
+
+#badman .vest {
+	width: 700px;
+	height: 700px;
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	background-size: 100%;
+	position: absolute;
+	left: -190px;
+	top: 210px;
+}
+
+#player {
+	position: absolute;
+	top: 0;
+	width: 100%;
+	transition: 750ms;
+}
+
+#player.hidden { top: 100vh; }
+
+#player .leftarm, #player .rightarm {
+	position: absolute;
+	top: 65vh;
+	height: 14em;
+	width: 6em;
+	transform-origin: bottom center;
+}
+
+#player .leftarm {
+	left: calc(10% - 6em);
+	background: linear-gradient(90deg, #333, #000);
+	border-radius: 100% 120% 8em 100%;
+	transform: rotateZ(45deg);
+	animation: pl_idle_lefttarm 1.5s infinite;
+}
+
+#player .rightarm {
+	right: calc(10% - 6em);
+	background: linear-gradient(270deg, #333, #000);
+	border-radius: 120% 100% 100% 8em;
+	transform: rotateZ(-45deg);
+	animation: pl_idle_rightarm 1.5s infinite 0.75s;
+}
+
+#player .hand {
+	width: 9em;
+	height: 9em;
+	top: -9em;
+	left: -1.5em;
+	border-radius: 50%;
+	position: absolute;
+    background-image: var(--fist-img);
+	background-size: cover;
+}
+
+#player .rightarm .hand { transform: scaleX(-1); }
+#player .rightarm.punch { animation: pl_punchright 0.2s; }
+#player .leftarm.punch { animation: pl_punchleft 0.2s; }
+
+#badman.talk .head::before { animation: bm_talk 0.3s infinite 0.2s; }
+#badman.punched .head { animation: bm_punched 0.15s; }
+#badman.punched.right .head::before { animation: bm_outchright 0.2s; }
+#badman.punched.left .head::before { animation: bm_outchleft 0.2s; }
+
+#punch-left, #punch-right {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+@keyframes bm_idle { 0%, 100% { transform: translatey(0px); } 50% { transform: translatey(-15px); } }
+@keyframes bm_head_idle { 0%, 50%, 100% { transform: translatex(0px) translatey(0px); } 25% { transform: translatex(-15px) translatey(10px); } 75% { transform: translatex(15px) translatey(10px); } }
+@keyframes pl_idle_rightarm { 0% { transform: rotatez(-45deg); } 50% { transform: rotatez(-40deg); } }
+@keyframes pl_idle_lefttarm { 0% { transform: rotatez(45deg); } 50% { transform: rotatez(40deg); } }
+@keyframes pl_punchright { 50% { transform: translateX(-20vh) translateY(-45vh) rotatez(-90deg) rotatex(50deg); } }
+@keyframes pl_punchleft { 50% { transform: translateX(20vh) translateY(-45vh) rotatez(90deg) rotatex(50deg); } }
+@keyframes bm_outchleft { 20% { transform: translateX(0) translateY(0) scale(0.4) rotate(0deg); } 80% { transform: translateX(25px) translateY(15px) scale(0.5) rotate(120deg); } }
+@keyframes bm_outchright { 20% { transform: translateX(0) translateY(0) scale(0.4) rotate(0deg); } 80% { transform: translateX(-25px) translateY(15px) scale(0.5) rotate(-120deg); } }
+@keyframes blink { 50% { background: #ffeb3b; color: #f33; } 80% { opacity: 0.7; } }
+@keyframes bm_punched { 50% { transform: scale(0.8); } }
+@keyframes bm_talk { 0%, 40% { top: 105%; } 20% { top: 100%; transform: rotate(5deg); } 70% { top: 100%; transform: rotate(-5deg); } 100% { top: 110%; } }

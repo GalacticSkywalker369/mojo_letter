@@ -1,0 +1,653 @@
+h1{
+    color: black;
+}
+
+.letterbox {
+    padding-bottom: 23.31px;
+    /* Remove height and overflow: hidden here so it takes its natural height */
+    width: 361px;
+    background: #FFFDFB;
+    border-radius: 16px;
+    border: 1px solid rgba(231, 229, 244, 0.7);
+    box-sizing: border-box;
+    box-shadow:
+        0px 4px 20px -2px rgba(92, 74, 74, 0.07),
+        0px 2px 6px -1px rgba(92, 74, 74, 0.04);
+    position: relative;
+}
+
+.dearMoulshree{
+    
+    /* overflow: hidden; */
+    font-family: 'Fasthand', cursive;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: 0px;
+  /* text-align: left; */
+    color: #352B2B;
+
+}
+
+.titleLine{
+    margin-top: 24px;
+    padding-top: 1px;
+    width: 311px;
+    background-color: rgb(231 229 228 / 60%);
+
+
+}
+
+.letterContent{
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 40px;
+}
+
+.header{
+    margin-bottom: 16px;
+}
+
+.paragraphContainer{
+    padding-top: 32px;
+
+}
+.paraOne{
+    font-family: 'Fasthand', cursive;
+    font-size: 17px;
+    font-weight: 100; 
+    color: rgb(154 136 136 / 80%);
+    line-height: 22.8px;
+    letter-spacing: 0px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.paraTwo{
+    margin-top: 24px;
+    font-family: 'Fasthand', cursive;
+    font-size: 17px;
+    font-weight: 100; 
+    color: rgb(154 136 136 / 80%);
+    line-height: 22.8px;
+    letter-spacing: 0px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.paraThree{
+    margin-top: 24px;
+    font-family: 'Fasthand', cursive;
+    font-size: 17px;
+    font-weight: 100; 
+    color: rgb(154 136 136 / 80%);
+    line-height: 22.8px;
+    letter-spacing: 0px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.paraFour{
+    margin-top: 24px;
+    font-family: 'Fasthand', cursive;
+    font-size: 17px;
+    font-weight: 100; 
+    color: rgb(154 136 136 / 80%);
+    line-height: 22.8px;
+    letter-spacing: 0px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.footerContainer{
+    padding-top: 39.69px;
+    
+    
+
+}
+
+
+.footerLine{
+    margin-top: 24px;
+    padding-top: 1px;
+    width: 311px;
+    background-color: rgb(231 229 228 / 60%);
+}
+
+.footerT1{
+    margin-top: 24px;
+    padding-bottom: 10p;
+    font-family: 'Fasthand', cursive;
+    font-size: 12px;
+   font-weight: 400; 
+
+    line-height: 16px;
+    letter-spacing: 0.6px;
+
+    text-align: left;
+    color: #9A8888;
+    opacity: 1;
+}
+
+.footerT2{
+    padding-top: 6px;
+    font-family: 'Fasthand', cursive;
+    font-size: 24px;
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 32px;
+    letter-spacing: 0px;
+
+    text-align: left;
+    color: #352B2B;
+    opacity: 1;
+}
+
+.footerT3{
+    padding-right: 6px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 16px;
+    letter-spacing: 0px;
+
+    text-align: left;
+    color: #D98A92;
+    opacity: 1;
+}
+
+.footerT4{
+    padding-left: 6px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 16px;
+    letter-spacing: 0px;
+
+    text-align: left;
+    color: #D98A92;
+    opacity: 1;
+}
+.footerDot{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 16px;
+    letter-spacing: 0px;
+
+    text-align: left;
+    color: #D98A92;
+    opacity: 1;
+}
+
+.footerLowerText{
+    padding-top: 16px;
+}
+.rocket-icon{
+    padding-left: -50px;
+    padding-bottom: 35px;
+    padding-right: 20px;
+    width: 80px;
+    height: 80px;
+    filter: brightness(0) saturate(100%) invert(87%) sepia(15%) saturate(2146%) hue-rotate(293deg) brightness(82%) contrast(88%);
+}
+
+.footerUltimate{
+    display: flex;
+    height:36px;
+}
+
+.section2{
+    padding-top: 48px;
+    margin-top: 96px;
+   
+}
+
+.midSectionTitle{
+
+}
+
+.redHeading{
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #B86871;
+
+}
+
+.blackHeading{
+    padding-top: 4px;
+    font-family: "Cormorant Garamond", serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #352B2B;
+}
+
+.Cards{
+    padding-top:24px;
+}
+
+.cardOne{
+    gap: 16px;
+    display:flex;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    /* height: 152px;
+    width: 361px; */
+    background-color: rgb(255 253 251 / 80%);
+    border-radius: 16px;
+    border: 1px solid rgba(231, 229, 244, 0.7);
+    box-sizing: border-box;
+    box-shadow:
+    0px 4px 20px -2px rgba(92, 74, 74, 0.07),
+    0px 2px 6px -1px rgba(92, 74, 74, 0.04);
+
+}
+.cardTwo{
+    margin-top:16px;
+    gap: 16px;
+    display:flex;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    /* height: 152px;
+    width: 361px; */
+    background-color: rgb(255 253 251 / 80%);
+    border-radius: 16px;
+    border: 1px solid rgba(231, 229, 244, 0.7);
+    box-sizing: border-box;
+    box-shadow:
+    0px 4px 20px -2px rgba(92, 74, 74, 0.07),
+    0px 2px 6px -1px rgba(92, 74, 74, 0.04);
+
+}
+
+.mindfulnessContainer{
+    flex-shrink:0;
+    
+    background-color: #F6E9EB;
+    border-radius: 50%;
+    height:40px;
+    width:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mindfulness-icon{
+    border-radius: 50%;
+    height:30px;
+    width:30px;
+
+}
+
+.CardText{
+    /* padding-left: 16px; */
+    /* padding-right: 20px; */
+
+}
+
+.cardTitle{
+    
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #352B2B;
+
+}
+.card-inner-text{
+    padding-top: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 19.5px;
+    letter-spacing: 0px;
+    color: #6B5B5B;
+
+}
+
+
+.accountabilityContainer{
+    flex-shrink:0;
+    background-color: rgb(226 232 223 / 70%);
+    border-radius: 50%;
+    height:40px;
+    width:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.accountibilit-icon{
+    border-radius: 50%;
+    height:30px;
+    width:30px;
+}
+
+.respectContainer{
+    flex-shrink:0;
+    background-color: #F6E9EB;
+    border-radius: 50%;
+    height:40px;
+    width:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.respect-icon{
+    border-radius: 50%;
+    height:40px;
+    width:40px;
+}
+
+.lastCardContainer{
+    padding-top: 48px;
+
+}
+
+.lastCard{
+    /* gap: 16px; */
+    display:flex;
+    flex-direction: column;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    /* height: 152px;
+    width: 361px; */
+    background-color: rgb(255 253 251 / 80%);
+    border-radius: 16px;
+    border: 1px solid rgba(231, 229, 244, 0.7);
+    box-sizing: border-box;
+    box-shadow:
+    0px 4px 20px -2px rgba(92, 74, 74, 0.07),
+    0px 2px 6px -1px rgba(92, 74, 74, 0.04);
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.timeContainer{
+    flex-shrink:0;
+    background-color: #DAD3F4;
+    border-radius: 50%;
+    height:40px;
+    width:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.time-icon{
+    border-radius: 50%;
+    height:50px;
+    width:50px;
+}
+
+.lastCardTitle{
+    padding-top: 12px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400; /* Regular */
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #352B2B;
+}
+
+.lastCardText{
+    padding-top: 8px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 300; 
+    font-size: 12px; 
+    line-height: 19.5px; 
+    letter-spacing: 0px; 
+    text-align: center; 
+    color: #6B5B5B;
+}
+
+.theButtonContainer{
+    padding-top:24px;
+    padding-left:24px;
+    padding-right:24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:12px;
+
+}
+
+.petal-btn{
+    padding-top:12px;
+    padding-bottom:12px;
+    height: 46px;
+    padding-right:24px;
+    padding-left:24px;
+    border-radius: 9999px;
+    background: linear-gradient(
+    rgba(232, 197, 200, 0.5) 0%,
+    rgba(238, 211, 214, 0.63) 13%,
+    rgba(241, 221, 223, 0.75) 25%,
+    #F6E9EB 50%,
+    rgba(241, 221, 223, 0.75) 75%,
+    rgba(238, 211, 214, 0.63) 88%,
+    rgba(232, 197, 200, 0.5) 100%
+);
+    border: 1px solid rgba(217, 138, 146, 0.4);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-content:space-evenly;
+    gap:10px;
+    align-items: center;
+
+
+
+
+
+}
+
+.punch-btn{
+    padding-top:12px;
+    padding-bottom:12px;
+    height: 46px;
+    padding-right:24px;
+    padding-left:24px;
+    border-radius: 9999px;
+    background: linear-gradient(
+    rgba(232, 197, 200, 0.5) 0%,
+    rgba(238, 211, 214, 0.63) 13%,
+    rgba(241, 221, 223, 0.75) 25%,
+    #F6E9EB 50%,
+    rgba(241, 221, 223, 0.75) 75%,
+    rgba(238, 211, 214, 0.63) 88%,
+    rgba(232, 197, 200, 0.5) 100%
+);
+    border: 1px solid rgba(217, 138, 146, 0.4);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-content:space-evenly;
+    gap:10px;
+    align-items: center;
+
+}
+
+
+.btn-text{
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400; /* Regular */
+    font-size: 14px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #352B2B;
+}
+
+.petal-btn-icon-container{
+    flex-shrink:0;
+    background-color: #DAD3F4;
+    border-radius: 50%;
+    height:16px;
+    width:16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.petal-btn-icon{
+    border-radius: 50%;
+    height:16px;
+    width:16px;
+}
+
+.punch-btn-icon-container{
+    flex-shrink:0;
+    /* background-color: #DAD3F4; */
+    border-radius: 50%;
+    height:20px;
+    width:20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.punch-btn-icon{
+    border-radius: 50%;
+    height:30px;
+    width:30px;
+    filter: brightness(0) saturate(100%) invert(36%) sepia(31%) saturate(5425%) hue-rotate(332deg) brightness(87%) contrast(91%);
+}
+
+.tape {
+  position: absolute; 
+  top: -15px; 
+  width: 90px; /* Reduced to fit the 361px card width */
+  height: 35px;
+  background: linear-gradient(
+    rgba(232, 197, 200, 0.5) 0%,
+    rgba(238, 211, 214, 0.63) 13%,
+    rgba(241, 221, 223, 0.75) 25%,
+    #F6E9EB 50%,
+    rgba(241, 221, 223, 0.75) 75%,
+    rgba(238, 211, 214, 0.63) 88%,
+    rgba(232, 197, 200, 0.5) 100%
+  );
+  border-left: 2px dashed rgba(217, 138, 146, 0.4);
+  border-right: 2px dashed rgba(217, 138, 146, 0.4);
+  box-sizing: border-box;
+  z-index: 10; 
+}
+
+.tape-left {
+  left: 30px;
+  transform: rotate(-2deg); 
+}
+
+.tape-right {
+  right: 30px;
+  transform: rotate(2deg); 
+}
+
+.privateLetter{
+
+    padding-left: 17px;
+    margin-bottom: 28px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.6px;
+    text-align: left;
+    color: rgba(154, 136, 136, 0.8);
+
+}
+
+
+.scroll{
+    margin-top: 500px;
+    font-family: 'Fasthand', cursive;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 22.8px;
+    letter-spacing: 0px;
+    /* text-align: left; */
+    color: #6B5B5B;
+}
+
+.scrollContainer{
+    height: 760px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 115px;
+
+}
+
+.scroll-icon-container{
+    margin-top: 200px;
+    /* height:50px; */
+    /* width:50px; */
+    padding-bottom: 400px;
+}
+
+.scroll-icon{
+        height:200px;
+
+    /* width:200px; */
+
+}
+
+
+.dear{
+
+        font-family: 'Fasthand', cursive;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: 0px;
+  /* text-align: left; */
+    color: #352B2B;
+}
+
+.musicplayer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paraOne .word, 
+.paraTwo .word, 
+.paraThree .word, 
+.paraFour .word {
+    font-family: 'Fasthand', cursive;
+    color: rgb(154 136 136 / 80%);
+}
+
+button:active{
+    background-color:#fa001d;
+
+}
